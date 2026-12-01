@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Warinporn Pengsri</title>
+  <style>
+    :root {
+      --ink: #302820;
+      --muted: #75695d;
+      --accent: #9a704d;
+      --paper: #fffdf9;
+      --wash: #f4eee6;
+      --line: #e6dbce;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 18px;
+      color: var(--ink);
+      background: #eee8df;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.75;
+    }
+    .page {
+      width: min(900px, 100%);
+      margin: 0 auto;
+      padding: 54px 58px;
+      background: var(--paper);
+      border-top: 8px solid var(--accent);
+      box-shadow: 0 12px 36px rgba(50, 40, 32, .10);
+    }
+    header { padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.25;
+      letter-spacing: .01em;
+    }
+    .name-sub {
+      margin: 7px 0 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: .95rem;
+    }
+    section { margin-top: 30px; }
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 13px;
+      color: var(--accent);
+      font-size: 1.15rem;
+      letter-spacing: .04em;
+    }
+    h2::after { content: ""; height: 1px; flex: 1; background: var(--line); }
+    p { margin: 0; }
+    .intro {
+      padding: 20px 22px;
+      background: var(--wash);
+      border-left: 3px solid var(--accent);
+      border-radius: 3px;
+    }
+    .entry {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 18px;
+      padding: 4px 0 15px;
+    }
+    .date { color: var(--muted); font-size: .92rem; font-weight: 700; }
+    .entry h3 { margin: 0 0 3px; font-size: 1.02rem; }
+    .place { margin-bottom: 6px; color: var(--muted); font-size: .94rem; }
+    .hobby {
+      display: inline-block;
+      margin: 5px 7px 0 0;
+      padding: 5px 13px;
+      border: 1px solid var(--line);
+      border-radius: 30px;
+      background: #fffaf3;
+      color: #5c4938;
+      font-size: .92rem;
+    }
+    footer {
+      margin-top: 38px;
+      padding-top: 15px;
+      border-top: 1px solid var(--line);
+      color: #988b7d;
+      font-size: .82rem;
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      body { padding: 0; background: var(--paper); }
+      .page { padding: 32px 22px; box-shadow: none; }
+      .entry { grid-template-columns: 1fr; gap: 2px; }
+    }
+    @media print {
+      body { padding: 0; background: white; }
+      .page { width: 100%; padding: 28px 36px; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <p class="eyebrow">Personal Resume</p>
+      <h1>Warinporn Pengsri</h1>
+      <p class="name-sub">Nickname: Kaem</p>
+      <div class="contact">
+        <span>Address: University of the Thai Chamber of Commerce</span>
+        <span>Age: 20</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Profile Statement</h2>
+      <div class="intro">
+        <p>Hello, my name is Warinporn Pengsri, and my nickname is Kaem. I am 20 years old and graduated from Jit Chan Secondary School in Hat Yai District, Songkhla Province. I am originally from Southern Thailand, specifically Songkhla, and moved to Bangkok to study two years ago. I would describe myself as an introvert.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Work Experience</h2>
+      <div class="entry">
+        <div class="date">January 2026 – Present</div>
+        <div>
+          <h3>Part-Time Restaurant Staff</h3>
+          <p class="place">Central Ladprao</p>
+          <p>I have been working part-time at a restaurant since January 2026 and continue to work there. This experience has helped me develop customer service skills, patience, and the ability to manage my time effectively while balancing work and study.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="date">Currently Enrolled · 2nd Year</div>
+        <div>
+          <h3>University of the Thai Chamber of Commerce</h3>
+          <p class="place">Faculty of Tourism and Service Industry · Event Major</p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="date">Graduated</div>
+        <div>
+          <h3>Jit Chan Secondary School</h3>
+          <p class="place">Hat Yai District, Songkhla Province, Thailand</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Interests / Hobbies</h2>
+      <p>In my free time, I enjoy exercising, especially fun and active activities that keep me moving and help me work up a sweat.</p>
+      <span class="hobby">Badminton</span>
+      <span class="hobby">Exercise</span>
+      <span class="hobby">Active Activities</span>
+    </section>
+
+    <footer>Warinporn Pengsri · Personal Resume</footer>
+  </main>
+</body>
+</html>
